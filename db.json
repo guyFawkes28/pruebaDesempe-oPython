@@ -1,0 +1,80 @@
+{
+    "books": [
+        {
+            "id": 1,
+            "title": "El principito",
+            "author": "Antoine de Saint-Exupéry",
+            "category": "Fantasy",
+            "price": 90000,
+            "stock": 10,
+            "date": "24/11/25"
+        },
+        {
+            "id": 2,
+            "title": "Hoy rico , mañana pobre",
+            "author": "Robin J.R",
+            "category": "Motivational",
+            "price": 60000,
+            "stock": 17,
+            "date": "24/11/25"
+        },
+        {
+            "id": 3,
+            "title": "La junta",
+            "author": "R.R Token",
+            "category": "Novela",
+            "price": 120000,
+            "stock": 1
+        },
+        {
+            "id": 4,
+            "title": "Historia de colombia",
+            "author": "Diana Uribe",
+            "category": "History",
+            "price": 200000,
+            "stock": 13,
+            "date": "24/11/25"
+        },
+        {
+            "id": 5,
+            "title": "Nacho lee",
+            "author": "Melanio Hernandez",
+            "category": "Study",
+            "price": 50000,
+            "stock": 2,
+            "date": "24/11/25"
+        }
+    ],
+    "sales": [
+        {
+            "customer": "andres",
+            "book": "El principito",
+            "author": "Antoine de Saint-Exupéry",
+            "category": "Fantasy",
+            "price": 90000,
+            "quantity": 5,
+            "total": 450000,
+            "date": "24/11/25"
+        },
+        {
+            "customer": "diego",
+            "book": "La junta",
+            "author": "R.R Token",
+            "category": "Novela",
+            "price": 120000,
+            "quantity": 15,
+            "total": 1800000,
+            "date": "24/11/25"
+        },
+        {
+            "customer": "jesus",
+            "book": "Nacho lee",
+            "author": "Melanio Hernandez",
+            "category": "Study",
+            "price": 50000,
+            "quantity": 20,
+            "total": 1000000,
+            "date": "24/11/25"
+        }
+    ]
+}

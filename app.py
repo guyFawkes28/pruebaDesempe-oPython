@@ -1,0 +1,12 @@
+from views.viewMenu import menu
+import models.data as db
+
+# ACA TENEMOS EL ORQUESTADOR , ARCHIVO app.py POSEE una funcion llamada APP ESTA CARGA DOS COSAS IMPORTANTISIMAS
+def App():
+    #AQUI QUE SIEMPRE ME CARGUE MIS DATOS DEL JSON
+    db.loadData()
+    #ACA QUE INVOQUE MI FUNCION MENU QUE VIENE DESDE VIEWS
+    menu()
+
+#ACA INVOCA LA FUNCION APP Y COMINZA LA MAGIA
+App()
